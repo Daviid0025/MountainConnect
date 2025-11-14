@@ -1,0 +1,30 @@
+/* Estilo general */
+body {
+    background-color: #f7f9fc;
+}
+
+/* Botones */
+.btn {
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Formularios */
+input, select, textarea {
+    border-radius: 10px !important;
+}
+
+/* Tarjetas */
+.card {
+    border-radius: 12px;
+    transition: 0.3s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
